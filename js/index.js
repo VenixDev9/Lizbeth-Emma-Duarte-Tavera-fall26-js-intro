@@ -1,21 +1,19 @@
 // creating footer to body
 const body = document.getElementsByTagName("body")[0];
 
-const footer = document.createElement("footer");
-footer.textContent = "© 2026 My First Website.";
-
-body.appendChild(footer);
+const footerEl = document.createElement("footer");
+body.appendChild(footerEl);
 
 // creating copyright
 const today = new Date();
 const thisYear = today.getFullYear();
 
-const footerEl = document.querySelector("footer");
+const footer = document.querySelector("footer");
 
-const copyrightEl = document.createElement("p");
-copyrightEl.innerHTML = "© Lizbeth Duarte-Tavera " + thisYear;
+const copyright = document.createElement("p");
+copyright.innerHTML = "© Lizbeth Duarte-Tavera " + thisYear;
 
-footerEl.appendChild(copyrightEl);
+footer.appendChild(copyright);
 
 // creating an array of string values
 const skills = ["JavaScript", "HTML", "GitHub", "Git"];
