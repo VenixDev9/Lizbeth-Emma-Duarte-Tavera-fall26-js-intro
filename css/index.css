@@ -102,3 +102,18 @@ nav a:hover {
 #Connect a:hover {
   text-decoration: underline;
 }
+
+#Skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+#Skills li {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
