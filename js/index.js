@@ -1,19 +1,21 @@
 // creating footer to body
 const body = document.getElementsByTagName("body")[0];
 
-const footerEl = document.createElement("footer");
-body.appendChild(footerEl);
+const footer = document.createElement("footer");
+footer.textContent = "© 2026 My First Website.";
+
+body.appendChild(footer);
 
 // creating copyright
 const today = new Date();
 const thisYear = today.getFullYear();
 
-const footer = document.querySelector("footer");
+const footerEl = document.querySelector("footer");
 
-const copyright = document.createElement("p");
-copyright.innerHTML = "© Lizbeth Duarte-Tavera " + thisYear;
+const copyrightEl = document.createElement("p");
+copyrightEl.innerHTML = "© Lizbeth Duarte-Tavera " + thisYear;
 
-footer.appendChild(copyright);
+footerEl.appendChild(copyrightEl);
 
 // creating an array of string values
 const skills = ["JavaScript", "HTML", "GitHub", "Git"];
@@ -30,3 +32,18 @@ for (let i = 0; i < skills.length; i++) {
   skill.textContent = skills[i];
   skillsList.appendChild(skill);
 }
+
+// creating messages in list
+const messageForm = document.querySelector('[name="leave_message"]');
+
+messageForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const name = event.target.usersName.value;
+  const email = event.target.usersEmail.value;
+  const message = event.target.usersMessage.value;
+
+  console.log(name, email, message);
+
+  event.target.reset();
+});
