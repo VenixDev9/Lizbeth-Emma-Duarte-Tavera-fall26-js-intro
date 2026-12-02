@@ -60,9 +60,10 @@ messageForm.addEventListener("submit", function (event) {
 
   const removeButton = document.createElement("button");
   removeButton.type = "button";
-  removeButton.textContent = "Remove";
+  removeButton.textContent = "remove";
   removeButton.addEventListener("click", function (event) {
-    event.target.parentNode.remove();
+    const entry = event.target.parentNode;
+    entry.remove();
   });
 
   newMessage.appendChild(nameLink);
