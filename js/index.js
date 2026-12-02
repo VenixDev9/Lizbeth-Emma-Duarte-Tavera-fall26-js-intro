@@ -73,3 +73,25 @@ messageForm.addEventListener("submit", function (event) {
 
   event.target.reset();
 });
+
+// create the fetch request
+fetch("https://api.github.com/users/VenixDev9/repos")
+  .then(function (response) {
+    return response.json();
+  })
+  .then(function (data) {
+    const repositories = data;
+    console.log(repositories);
+
+    const projectSection = document.querySelector("#Projects");
+    const projectList = projectSection.querySelector("ul");
+
+    for (let i = 0; i < repositories.length; i++) {
+      const project = document.createElement("li");
+      project.textContent = repositories[i].name;
+      projectList.appendChild(project);
+    }
+  })
+  .catch(function (error) {
+    console.error("Error fetching repositories:", error);
+  });
