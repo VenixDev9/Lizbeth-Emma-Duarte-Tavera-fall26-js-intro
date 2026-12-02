@@ -45,5 +45,26 @@ messageForm.addEventListener("submit", function (event) {
 
   console.log(name, email, message);
 
+  // show messages in the list
+  const messageList = document.querySelector("#messages ul");
+
+  const newMessage = document.createElement("li");
+
+  const nameLink = document.createElement("a");
+  nameLink.href = "mailto:" + email;
+  nameLink.textContent = name;
+  const messageSpan = document.createElement("span");
+  messageSpan.textContent = message;
+  const removeButton = document.createElement("button");
+  removeButton.textContent = "Remove";
+  removeButton.addEventListener("click", function () {
+    newMessage.remove();
+  });
+
+  newMessage.appendChild(nameLink);
+  newMessage.appendChild(messageSpan);
+  newMessage.appendChild(removeButton);
+  messageList.appendChild(newMessage);
+
   event.target.reset();
 });
