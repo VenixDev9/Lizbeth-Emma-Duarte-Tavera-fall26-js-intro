@@ -46,19 +46,23 @@ messageForm.addEventListener("submit", function (event) {
   console.log(name, email, message);
 
   // show messages in the list
-  const messageList = document.querySelector("#messages ul");
+  const messageSection = document.querySelector("#messages");
+  const messageList = messageSection.querySelector("ul");
 
   const newMessage = document.createElement("li");
 
   const nameLink = document.createElement("a");
   nameLink.href = "mailto:" + email;
   nameLink.textContent = name;
+
   const messageSpan = document.createElement("span");
   messageSpan.textContent = message;
+
   const removeButton = document.createElement("button");
+  removeButton.type = "button";
   removeButton.textContent = "Remove";
-  removeButton.addEventListener("click", function () {
-    newMessage.remove();
+  removeButton.addEventListener("click", function (event) {
+    event.target.parentNode.remove();
   });
 
   newMessage.appendChild(nameLink);
