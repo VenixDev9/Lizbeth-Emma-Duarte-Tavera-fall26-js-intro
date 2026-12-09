@@ -165,3 +165,24 @@ nav a:hover {
     padding: 14px;
   }
 }
+
+#Projects ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+#Projects li {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  #Projects li {
+    padding: 10px 14px;
+  }
+}
