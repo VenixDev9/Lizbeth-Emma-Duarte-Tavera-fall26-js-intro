@@ -45,5 +45,56 @@ messageForm.addEventListener("submit", function (event) {
 
   console.log(name, email, message);
 
+  // show messages in the list
+  const messageSection = document.querySelector("#messages");
+  const messageList = messageSection.querySelector("ul");
+
+  const newMessage = document.createElement("li");
+
+  const nameLink = document.createElement("a");
+  nameLink.href = "mailto:" + email;
+  nameLink.textContent = name;
+
+  const messageSpan = document.createElement("span");
+  messageSpan.textContent = message;
+
+  const removeButton = document.createElement("button");
+  removeButton.type = "button";
+  removeButton.textContent = "remove";
+  removeButton.addEventListener("click", function (event) {
+    const entry = event.target.parentNode;
+    entry.remove();
+  });
+
+  newMessage.appendChild(nameLink);
+  newMessage.appendChild(messageSpan);
+  newMessage.appendChild(removeButton);
+  messageList.appendChild(newMessage);
+
   event.target.reset();
 });
+
+// create the fetch request
+function fetchRepositories() {
+  fetch("https://api.github.com/users/VenixDev9/repos")
+    .then(function (response) {
+      return response.json();
+    })
+    .then(function (data) {
+      const repositories = data;
+      console.log(repositories);
+
+      const projectSection = document.querySelector("#Projects");
+      const projectList = projectSection.querySelector("ul");
+
+      for (let i = 0; i < repositories.length; i++) {
+        const project = document.createElement("li");
+        project.textContent = repositories[i].name;
+        projectList.appendChild(project);
+      }
+    })
+    .catch(function (error) {
+      console.error("Error fetching repositories:", error);
+    });
+}
+fetchRepositories();
