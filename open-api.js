@@ -1,8 +1,10 @@
+// creating the dom references
 const output = document.getElementById("output");
 const peopleBtn = document.getElementById("peopleBtn");
 const planetsBtn = document.getElementById("planetsBtn");
 
-// The Endpoint 1: Characters (People)
+// creating the Endpoint 1: Characters (People)
+// here fetches the characters and displays them as cards
 async function getPeople() {
   output.innerHTML = "";
   try {
@@ -56,7 +58,7 @@ async function getPlanets() {
   }
 }
 
-// Event listeners for button
+// connect button to the fetch functions
 peopleBtn.addEventListener("click", getPeople);
 planetsBtn.addEventListener("click", getPlanets);
 

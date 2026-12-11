@@ -7,6 +7,7 @@ footer.textContent = "© 2026 My First Website.";
 body.appendChild(footer);
 
 // creating copyright
+// creates the current year and adds a copyright to the footer
 const today = new Date();
 const thisYear = today.getFullYear();
 
