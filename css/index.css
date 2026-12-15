@@ -1,6 +1,6 @@
 body {
-  background-color: #add8e6;
-  color: #1a1a2e;
+  background-color: #fff5ee;
+  color: #4a3728;
   font-family: "Segoe UI", Sans-serif;
   font-size: 12px;
   margin: 0;
@@ -9,7 +9,7 @@ body {
 
 h1,
 h2 {
-  color: #0077be;
+  color: #d4763a;
   font-weight: 700;
 }
 
@@ -34,7 +34,7 @@ section {
 nav {
   position: sticky;
   top: 0;
-  background-color: #16213e;
+  background-color: #3d2b1f;
   padding: 1rem;
   z-index: 100;
 }
@@ -48,7 +48,7 @@ nav ul {
 }
 
 nav a {
-  color: #add8e6;
+  color: #ffd9b3;
   text-decoration: none;
 }
 
@@ -66,7 +66,7 @@ nav a:hover {
   align-items: baseline;
   margin-bottom: 1rem;
   padding: 1rem;
-  background-color: #e8f4fd;
+  background-color: #fff0e0;
   border-radius: 8px;
 }
 
@@ -94,7 +94,7 @@ nav a:hover {
 }
 
 #Connect a {
-  color: #0077be;
+  color: #d4763a;
   text-decoration: none;
   font-size: 1.1rem;
 }
@@ -112,7 +112,7 @@ nav a:hover {
 }
 
 #Skills li {
-  background-color: #1a1a2e;
+  background-color: #4a3728;
   color: white;
   padding: 8px 16px;
   border-radius: 4px;
@@ -135,14 +135,14 @@ nav a:hover {
 #Message textarea {
   padding: 12px;
   font-size: 16px;
-  border: 1px solid #ccc;
+  border: 1px solid #d4b896;
   border-radius: 4px;
   width: 100%;
   box-sizing: border-box;
 }
 
 #Message button {
-  background-color: #0077be;
+  background-color: #d4763a;
   color: white;
   padding: 12px;
   border: none;
@@ -151,7 +151,7 @@ nav a:hover {
 }
 
 #Message button:hover {
-  background-color: #005a8e;
+  background-color: #b85a20;
 }
 
 @media (max-width: 600px) {
@@ -175,7 +175,7 @@ nav a:hover {
 }
 
 #Projects li {
-  background-color: #1a1a2e;
+  background-color: #4a3728;
   color: white;
   padding: 8px 16px;
   border-radius: 8px;
