@@ -1,8 +1,9 @@
+/* styles */
 body {
   background-color: #fff5ee;
   color: #4a3728;
   font-family: "Segoe UI", Sans-serif;
-  font-size: 12px;
+  font-size: 16px;
   margin: 0;
   padding: 0;
 }
@@ -21,7 +22,7 @@ h1 {
 h2 {
   font-size: 1.8rem;
 }
-
+/* layout of section */
 section {
   padding: 2rem;
   margin: 1rem 0;
@@ -31,6 +32,7 @@ section {
   text-align: center;
 }
 
+/*Navigation */
 nav {
   position: sticky;
   top: 0;
@@ -56,6 +58,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
+/* style for Experience */
 #Experience ul {
   list-style: none;
 }
@@ -86,6 +89,7 @@ nav a:hover {
   margin-top: 0.5rem;
 }
 
+/* style for connect */
 #Connect ul {
   list-style: none;
   padding: 0;
@@ -102,7 +106,7 @@ nav a:hover {
 #Connect a:hover {
   text-decoration: underline;
 }
-
+/* style for skills */
 #Skills ul {
   display: flex;
   flex-wrap: wrap;
@@ -118,6 +122,7 @@ nav a:hover {
   border-radius: 4px;
 }
 
+/* style for message form */
 #Message form {
   display: flex;
   flex-direction: column;
@@ -154,6 +159,7 @@ nav a:hover {
   background-color: #b85a20;
 }
 
+/* media info style */
 @media (max-width: 600px) {
   #Message input,
   #Message textarea {
@@ -166,6 +172,16 @@ nav a:hover {
   }
 }
 
+/* Messages list */
+#messages ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+/* project styles */
 #Projects ul {
   display: flex;
   flex-wrap: wrap;
