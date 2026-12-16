@@ -1,5 +1,6 @@
+/* give the color to the background page, gives color to the text and gives the font and size for the page */
 body {
-  background-color: #add8e6;
+  background-color: #fff5ee;
   color: #1a1a2e;
   font-family: "Segoe UI", Sans-serif;
   font-size: 12px;
@@ -7,38 +8,45 @@ body {
   padding: 0;
 }
 
+/* give the style of the main title and section headings and gives  bold weight so it stands out from the other text */
 h1,
 h2 {
-  color: #0077be;
+  color: #d4763a;
   font-weight: 700;
 }
 
+/* makes the title a bit large and has it centered at top of page */
 h1 {
   font-size: 2.5rem;
   text-align: center;
 }
 
+/* gives the section heading a smaller size than the main title */
 h2 {
   font-size: 1.8rem;
 }
 
+/* creates space around the sections so it is not too close to each other */
 section {
   padding: 2rem;
   margin: 1rem 0;
 }
 
+/* puts the section text in the center */
 #About {
   text-align: center;
 }
 
+/* has the navigation bar at the top of screen and it has a color to the background of it */
 nav {
   position: sticky;
   top: 0;
-  background-color: #16213e;
+  background-color: #3d2b1f;
   padding: 1rem;
   z-index: 100;
 }
 
+/* it has no bullet points and has the flexbox with a bit of space */
 nav ul {
   list-style: none;
   padding: 0;
@@ -47,8 +55,9 @@ nav ul {
   gap: 1.5rem;
 }
 
+/* gives the links with color and no underline but adds its on the hover*/ 
 nav a {
-  color: #add8e6;
+  color: #ffd9b3;
   text-decoration: none;
 }
 
@@ -56,36 +65,41 @@ nav a:hover {
   text-decoration: underline;
 }
 
+/* it takes away the bullet points from the list */
 #Experience ul {
   list-style: none;
 }
 
+/* has each item using flexbox and has the color background with the corners*/ 
 #Experience li {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   margin-bottom: 1rem;
   padding: 1rem;
-  background-color: #e8f4fd;
+  background-color: #fff0e0;
   border-radius: 8px;
 }
 
+/* it gives the title have some space on the left side */
 #Experience .Experience-information {
   flex: 1;
   font-weight: 700;
   font-size: 1.1rem;
 }
-
+/* has the date going to the right*/
 #Experience .date {
   flex: 0 0 auto;
-  color: #555;
+  color: #8b7355;
 }
 
+/* has the description drop */
 #Experience .description {
   flex-basis: 100%;
   margin-top: 0.5rem;
 }
 
+/* takes away bullet points and has links horizontally*/
 #Connect ul {
   list-style: none;
   padding: 0;
@@ -93,8 +107,9 @@ nav a:hover {
   gap: 1.5rem;
 }
 
+/* gives styles to the links*/
 #Connect a {
-  color: #0077be;
+  color: #d4763a;
   text-decoration: none;
   font-size: 1.1rem;
 }
@@ -103,6 +118,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
+/* as the skill in a row using the flexbox*/
 #Skills ul {
   display: flex;
   flex-wrap: wrap;
@@ -111,13 +127,15 @@ nav a:hover {
   padding: 0;
 }
 
+/* gives each one a dark background with white text and corners*/
 #Skills li {
-  background-color: #1a1a2e;
+  background-color: #4a3728;
   color: white;
   padding: 8px 16px;
   border-radius: 4px;
 }
 
+/* has it stacked the forms vertically with the flexbox */
 #Message form {
   display: flex;
   flex-direction: column;
@@ -126,23 +144,26 @@ nav a:hover {
   margin: 0 auto;
 }
 
+/* it gets the form labeled bold and puts a gap */
 #Message label {
   font-weight: 700;
   margin-top: 0.5rem;
 }
 
+/* it styles the input */
 #Message input,
 #Message textarea {
   padding: 12px;
   font-size: 16px;
-  border: 1px solid #ccc;
+  border: 1px solid #d4b896;
   border-radius: 4px;
   width: 100%;
   box-sizing: border-box;
 }
 
+/* gives the button style of an orange background, has white text, takes away the border and adds a pointer */
 #Message button {
-  background-color: #0077be;
+  background-color: #d4763a;
   color: white;
   padding: 12px;
   border: none;
@@ -150,10 +171,45 @@ nav a:hover {
   cursor: pointer;
 }
 
+/* makes the button darker when hovered over */
 #Message button:hover {
-  background-color: #005a8e;
+  background-color: #b85a20;
 }
 
+/* has the messages in a row using the flexbox so messages are side by side */
+#messages ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* give each message the light background with color and each card is wide to fill space */
+#messages li {
+  background-color: #fff0e0;
+  padding: 1rem;
+  border-radius: 8px;
+  flex: 1 1 250px;
+}
+/* has the project names in a row using the flexbox */
+#Projects ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+/* give each project a dark brown background with white text */
+#Projects li {
+  background-color: #4a3728;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* increases the padding and makes button a good size to fit screen */
 @media (max-width: 600px) {
   #Message input,
   #Message textarea {
@@ -166,21 +222,7 @@ nav a:hover {
   }
 }
 
-#Projects ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  list-style: none;
-  padding: 0;
-}
-
-#Projects li {
-  background-color: #1a1a2e;
-  color: white;
-  padding: 8px 16px;
-  border-radius: 8px;
-}
-
+/* reduces the padding */
 @media (max-width: 600px) {
   #Projects li {
     padding: 10px 14px;

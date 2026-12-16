@@ -3,18 +3,18 @@ body {
   max-width: 900px;
   margin: 0 auto;
   padding: 0 1rem 1rem 1rem;
-  background: #1a2a4a;
-  color: #e0e0e0;
+  background: #fff5ee;
+  color: #4a3728;
 }
 
 .top-nav {
   padding: 1rem 0;
-  border-bottom: 1px solid #333;
+  border-bottom: 1px solid #d4b896;
   margin-bottom: 1rem;
 }
 
 .top-nav a {
-  color: #f5c518;
+  color: #d4763a;
   text-decoration: underline;
 }
 
@@ -22,16 +22,16 @@ body {
   padding: 0.5rem 1rem;
   margin-right: 0.5rem;
   cursor: pointer;
-  background: #1a1a1a;
-  color: #e0e0e0;
-  border: 1px solid #444;
+  background: #4a3728;
+  color: #fff5ee;
+  border: 1px solid #d4b896;
   border-radius: 4px;
   font-size: 1rem;
 }
 
 .buttons button:hover {
-  background: #f5c518;
-  color: #0d0d0d;
+  background: #d4763a;
+  color: #fff;
 }
 
 #output {
@@ -42,19 +42,19 @@ body {
 }
 
 .card {
-  background: #b8d4f0;
-  border: 1px solid #333;
+  background: #fff0e0;
+  border: 1px solid #d4b896;
   border-radius: 8px;
   padding: 1rem;
   margin-bottom: 1rem;
 }
 .card h3 {
   margin: 0 0 0.4rem 0;
-  color: #1a1a3a;
+  color: #d4763a;
 }
 .card p {
   margin: 0.2rem 0;
-  color: #222;
+  color: #4a3728;
 }
 
 .error {
