@@ -1,6 +1,6 @@
 # Lizbeth-Emma-Duarte-Tavera-fall26-js-intro
 
-Portfolio Project for Intro to Programmig Course with Code the Dream
+Portfolio Project for Intro to Programming Course with Code the Dream
 Lizbeth Emma Duarte Tavera
 
 ## How to run my Project:
